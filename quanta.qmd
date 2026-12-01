@@ -27,8 +27,6 @@ Part of our research program is to uncover if and how AI tutors help students le
 
 [QUANTA pedagogical core on Zenodo](https://doi.org/10.5281/zenodo.22812921)
 
-## Contact
-
-QUANTA is developed in the Penn State Department of Physics with collaborators in educational psychology. Questions about the project can be sent to Louis Leblond at [lul29@psu.edu](mailto:lul29@psu.edu).
+## Team
 
 Sarah Shandera, Eric Hudson, Chad Hanna, Gus Eberlein and Rayne Sperling helped design the tutor, and Jack Armstrong and Emery Wingert tested early versions. The project is supported by the Eberly College of Science Teaching Innovation Grant and the Penn State AI Center Large Course Transformation program.
