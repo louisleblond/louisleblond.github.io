@@ -1,0 +1,34 @@
+---
+title: "QUANTA, an AI physics tutor at Penn State"
+subtitle: "A coach on the instructional team."
+---
+
+Chatbots are very good at giving answers, which is exactly what a teacher should not do. Students learn physics by doing physics, not by watching it being done. QUANTA is an AI tutor built by Penn State physicists to coach students through their own work.
+
+## What a conversation looks like
+
+This is the tutor's chat window with an example exchange.
+
+![From a test session during development. The handwriting was written directly on the screen. The tutor's reply is on the right.](images/quanta-canvas-example.png){.quanta-figure fig-alt="The tutor in a quantum mechanics course. On the left, a canvas with a handwritten calculation of a spin state and a transition probability. On the right, the tutor says it can follow the steps, quotes the first line back as typeset math, and asks what the state's inner product with itself gives and whether a physical state must satisfy a condition on it."}
+
+## Grounded in the course
+
+QUANTA knows what a course is trying to teach because of the instructor-authored material: the learning objectives, the notation, the problem bank with its solutions, and weekly notes.
+
+## Humans first
+
+QUANTA is one more help resource, not the only help. The best way to learn is still with people: instructors, teaching assistants, office hours and other students.
+
+Instructors do not see what students write to the tutor. All questions are safe to ask. No student identifiers are sent to the companies that provide the AI models, and student conversations are not used to train those models.
+
+## For instructors
+
+Part of our research program is to uncover if and how AI tutors help students learn. The pedagogical core, the part of the prompt that makes the tutor coach instead of answer, is published openly and can be adapted to another course or another platform.
+
+[QUANTA pedagogical core on Zenodo](https://doi.org/10.5281/zenodo.22812921)
+
+## Contact
+
+QUANTA is developed in the Penn State Department of Physics with collaborators in educational psychology. Questions about the project can be sent to Louis Leblond at [lul29@psu.edu](mailto:lul29@psu.edu).
+
+Sarah Shandera, Eric Hudson, Chad Hanna, Gus Eberlein and Rayne Sperling helped design the tutor, and Jack Armstrong and Emery Wingert tested early versions. The project is supported by the Eberly College of Science Teaching Innovation Grant and the Penn State AI Center Large Course Transformation program.

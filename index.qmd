@@ -38,7 +38,9 @@ How can we help students plan, monitor, and reflect on their own learning? The *
 ::: {.card}
 ### AI in Education
 
-Generative AI is changing both how students study and how we do research. We are piloting AI tutors in introductory physics and developing methods for using large language models in qualitative coding.
+Generative AI is changing both how students study and how we do research. We are building and studying **QUANTA**, an AI physics tutor that coaches students with questions and hints instead of giving answers, piloted in Penn State physics courses in Fall 2026.
+
+[About QUANTA](quanta.qmd){.btn .btn-primary .btn-sm}
 :::
 
 ::: {.card}

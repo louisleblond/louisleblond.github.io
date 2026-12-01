@@ -12,6 +12,8 @@ website:
     left:
       - text: "What We Do"
         href: index.qmd
+      - text: "QUANTA"
+        href: quanta.qmd
       - text: "People"
         href: people.qmd
       - text: "Publications"

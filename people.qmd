@@ -13,7 +13,7 @@ title: "People"
 
 **Teaching Professor in Physics & Director of Online Education**, Penn State University
 
-The long-term objective of his education research program is to help students become better self-directed learners while they experience an education system that is fun, rewarding, inclusive and equitable. He's always looking for collaborators to learn from and work with!
+The long-term objective of my education research program is to help students become better self-directed learners while they experience an education system that is fun, rewarding, inclusive and equitable. I'm always looking for collaborators to learn from and work with!
 
 [Email Louis](mailto:lul29@psu.edu){.btn .btn-outline-primary .btn-sm}
 :::
@@ -24,28 +24,12 @@ The long-term objective of his education research program is to help students be
 
 ::: {.person-card}
 
-![Jude Sullivan](images/people/jude-sullivan.jpg)
+![Gus Eberlein](images/people/gus-eberlein.png)
 
 ::: {.person-info}
-### Jude Sullivan
+### Gus Eberlein
 
-**Graduate student in Psychology and Women's, Gender, and Sexuality Studies** (advisor: Jes Matsick)
-
-Current project: Barriers and enablers for non-traditional adult learners in asynchronous physics courses.
-:::
-
-:::
-
-::: {.person-card}
-
-![Ashlyn Leary](images/people/ashlyn-leary.jpg)
-
-::: {.person-info}
-### Ashlyn Leary
-
-**Undergraduate student, Lehigh University** -- Physics, Sociology, and Data Science minor
-
-Current project: Barriers and enablers for non-traditional adult learners in asynchronous physics courses.
+**Graduate student in Physics**
 :::
 
 :::
@@ -58,8 +42,30 @@ Current project: Barriers and enablers for non-traditional adult learners in asy
 ### Tyler Lowman
 
 **Graduate student in Physics**
+:::
 
-Current project: Study of the Qualifying Exam Change Process
+:::
+
+::: {.person-card}
+
+![Jude Sullivan](images/people/jude-sullivan.jpg)
+
+::: {.person-info}
+### Jude Sullivan
+
+**Graduate student in Psychology and Women's, Gender, and Sexuality Studies** (advisor: Jes Matsick)
+:::
+
+:::
+
+::: {.person-card}
+
+![Ashlyn Leary](images/people/ashlyn-leary.jpg)
+
+::: {.person-info}
+### Ashlyn Leary
+
+**Undergraduate student, Lehigh University** -- Physics, Sociology, and Data Science minor
 :::
 
 :::
@@ -72,8 +78,6 @@ Current project: Study of the Qualifying Exam Change Process
 ### Emery Wingert
 
 **Undergraduate student, Penn State University** -- SURE program (Summer 2026)
-
-Current projects: Attitudes toward physics (CLASS survey) in asynchronous online courses, and a decade-scale historical study of online versus in-person introductory physics.
 :::
 
 :::
@@ -86,8 +90,6 @@ Current projects: Attitudes toward physics (CLASS survey) in asynchronous online
 ### Jack Armstrong
 
 **REU student (Summer 2026)**
-
-Current project: Study of the Qualifying Exam Change Process.
 :::
 
 :::
