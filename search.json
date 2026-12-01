@@ -1,5 +1,103 @@
 [
   {
+    "objectID": "quanta.html",
+    "href": "quanta.html",
+    "title": "QUANTA, an AI physics tutor at Penn State",
+    "section": "",
+    "text": "Chatbots are very good at giving answers, which is exactly what a teacher should not do. Students learn physics by doing physics, not by watching it being done. QUANTA is an AI tutor built by Penn State physicists to coach students through their own work."
+  },
+  {
+    "objectID": "quanta.html#what-a-conversation-looks-like",
+    "href": "quanta.html#what-a-conversation-looks-like",
+    "title": "QUANTA, an AI physics tutor at Penn State",
+    "section": "What a conversation looks like",
+    "text": "What a conversation looks like\nThis is the tutor’s chat window with an example exchange.\n\n\n\nFrom a test session during development. The handwriting was written directly on the screen. The tutor’s reply is on the right."
+  },
+  {
+    "objectID": "quanta.html#grounded-in-the-course",
+    "href": "quanta.html#grounded-in-the-course",
+    "title": "QUANTA, an AI physics tutor at Penn State",
+    "section": "Grounded in the course",
+    "text": "Grounded in the course\nQUANTA knows what a course is trying to teach because of the instructor-authored material: the learning objectives, the notation, the problem bank with its solutions, and weekly notes."
+  },
+  {
+    "objectID": "quanta.html#humans-first",
+    "href": "quanta.html#humans-first",
+    "title": "QUANTA, an AI physics tutor at Penn State",
+    "section": "Humans first",
+    "text": "Humans first\nQUANTA is one more help resource, not the only help. The best way to learn is still with people: instructors, teaching assistants, office hours and other students.\nInstructors do not see what students write to the tutor. All questions are safe to ask. No student identifiers are sent to the companies that provide the AI models, and student conversations are not used to train those models."
+  },
+  {
+    "objectID": "quanta.html#for-instructors",
+    "href": "quanta.html#for-instructors",
+    "title": "QUANTA, an AI physics tutor at Penn State",
+    "section": "For instructors",
+    "text": "For instructors\nPart of our research program is to uncover if and how AI tutors help students learn. The pedagogical core, the part of the prompt that makes the tutor coach instead of answer, is published openly and can be adapted to another course or another platform.\nQUANTA pedagogical core on Zenodo"
+  },
+  {
+    "objectID": "quanta.html#contact",
+    "href": "quanta.html#contact",
+    "title": "QUANTA, an AI physics tutor at Penn State",
+    "section": "Contact",
+    "text": "Contact\nQUANTA is developed in the Penn State Department of Physics with collaborators in educational psychology. Questions about the project can be sent to Louis Leblond at lul29@psu.edu.\nSarah Shandera, Eric Hudson, Chad Hanna, Gus Eberlein and Rayne Sperling helped design the tutor, and Jack Armstrong and Emery Wingert tested early versions. The project is supported by the Eberly College of Science Teaching Innovation Grant and the Penn State AI Center Large Course Transformation program."
+  },
+  {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "People",
+    "section": "",
+    "text": "Louis Leblond\n\n\n\n\nTeaching Professor in Physics & Director of Online Education, Penn State University\nThe long-term objective of my education research program is to help students become better self-directed learners while they experience an education system that is fun, rewarding, inclusive and equitable. I’m always looking for collaborators to learn from and work with!\nEmail Louis"
+  },
+  {
+    "objectID": "people.html#principal-investigator",
+    "href": "people.html#principal-investigator",
+    "title": "People",
+    "section": "",
+    "text": "Louis Leblond\n\n\n\n\nTeaching Professor in Physics & Director of Online Education, Penn State University\nThe long-term objective of my education research program is to help students become better self-directed learners while they experience an education system that is fun, rewarding, inclusive and equitable. I’m always looking for collaborators to learn from and work with!\nEmail Louis"
+  },
+  {
+    "objectID": "people.html#current-students",
+    "href": "people.html#current-students",
+    "title": "People",
+    "section": "Current Students",
+    "text": "Current Students\n\n\n\n\nGus Eberlein\n\n\n\nGus Eberlein\nGraduate student in Physics\n\n\n\n\n\n\nTyler Lowman\n\n\n\nTyler Lowman\nGraduate student in Physics\n\n\n\n\n\n\nJude Sullivan\n\n\n\nJude Sullivan\nGraduate student in Psychology and Women’s, Gender, and Sexuality Studies (advisor: Jes Matsick)\n\n\n\n\n\n\nAshlyn Leary\n\n\n\nAshlyn Leary\nUndergraduate student, Lehigh University – Physics, Sociology, and Data Science minor\n\n\n\n\n\n\nEmery Wingert\n\n\n\nEmery Wingert\nUndergraduate student, Penn State University – SURE program (Summer 2026)\n\n\n\n\n\n\nJack Armstrong\n\n\n\nJack Armstrong\nREU student (Summer 2026)"
+  },
+  {
+    "objectID": "people.html#former-students",
+    "href": "people.html#former-students",
+    "title": "People",
+    "section": "Former Students",
+    "text": "Former Students\n\n\n\n\nJulian Mintz\n\n\n\nJulian Mintz\nM.Sc. 2026 (co-advisor with Eric Hudson)\n\n\n\n\n\n\nHeer Patel\n\n\n\nHeer Patel\nUndergraduate student, Penn State University\n\n\n\n\n\n\nMeghan Ishler\n\n\n\nMeghan Ishler\nB.Sc. 2025, Physics and Mathematics\nNow: Graduate student in Mathematics Education at New Hampshire University. Project: Impact of learning strategies in online versus in-person courses.\n\n\n\n\n\n\nEmma Koller\n\n\n\nEmma Koller\nB.Sc. 2020, Physics and Astrophysics\nProject: Study of efficacy of hands-on laboratories in online courses.\n\n\n\n\n\n\nMar Alegre\n\n\n\nMar Alegre\nM.S. 2019\nWork on attitude surveys in introductory physics courses. ANOVA analysis combining CLASS, modified FCI and course grade."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Louis Leblond -- Physics Education Research Group",
+    "section": "",
+    "text": "We are a physics education research group in the Department of Physics at Penn State University. We believe higher education courses should help students become better learners, better problem-solvers and better critical thinkers. At the same time, students should experience an education system that is fun, rewarding, inclusive, and equitable.\nMeet the team Read our work"
+  },
+  {
+    "objectID": "index.html#helping-students-become-self-directed-learners",
+    "href": "index.html#helping-students-become-self-directed-learners",
+    "title": "Louis Leblond -- Physics Education Research Group",
+    "section": "",
+    "text": "We are a physics education research group in the Department of Physics at Penn State University. We believe higher education courses should help students become better learners, better problem-solvers and better critical thinkers. At the same time, students should experience an education system that is fun, rewarding, inclusive, and equitable.\nMeet the team Read our work"
+  },
+  {
+    "objectID": "index.html#research-areas",
+    "href": "index.html#research-areas",
+    "title": "Louis Leblond -- Physics Education Research Group",
+    "section": "Research Areas",
+    "text": "Research Areas\n\n\nOnline Physics & Adult Learners\nWho succeeds in asynchronous online physics, and why? Through interviews with students (in collaboration with Arizona State University), a decade of historical course data, and attitude surveys, we study the barriers and enablers that shape success for adult learners balancing coursework with work and caregiving – including how proctoring, academic integrity, and AI play out in online courses.\nSupported by NSF ECR:BCSER Award #2422432.\n\n\nSelf-Regulated Learning\nHow can we help students plan, monitor, and reflect on their own learning? The Success through Self-Regulated Learning (Nudge/StSRL) project studies how digital prompts embedded in large STEM courses support students’ self-regulated learning, in collaboration with Rayne Sperling’s group in Educational Psychology.\nAn NSF Level 2 IUSE project, Award #2337176.\nProject site\n\n\nAI in Education\nGenerative AI is changing both how students study and how we do research. We are building and studying QUANTA, an AI physics tutor that coaches students with questions and hints instead of giving answers, piloted in Penn State physics courses in Fall 2026.\nAbout QUANTA\n\n\nAssessment & Grading\nWe design and study assessment practices that are more equitable and more meaningful: alternative and standards-based grading, oral exams in online courses, and a study of graduate qualifying exam reform.\nAlternative grading"
+  },
+  {
+    "objectID": "index.html#funding",
+    "href": "index.html#funding",
+    "title": "Louis Leblond -- Physics Education Research Group",
+    "section": "Funding",
+    "text": "Funding\nOur work is supported by the National Science Foundation (ECR:BCSER Award #2422432 and IUSE Award #2337176). Any opinions, findings, and conclusions are those of the authors and do not necessarily reflect the views of the NSF."
+  },
+  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications & Posters",
@@ -26,61 +124,5 @@
     "title": "Publications & Posters",
     "section": "More",
     "text": "More\n\narXiv publications\nGoogle Scholar"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Louis Leblond -- Physics Education Research Group",
-    "section": "",
-    "text": "We are a physics education research group in the Department of Physics at Penn State University. We believe higher education courses should help students become better learners, better problem-solvers and better critical thinkers. At the same time, students should experience an education system that is fun, rewarding, inclusive, and equitable.\nMeet the team Read our work"
-  },
-  {
-    "objectID": "index.html#helping-students-become-self-directed-learners",
-    "href": "index.html#helping-students-become-self-directed-learners",
-    "title": "Louis Leblond -- Physics Education Research Group",
-    "section": "",
-    "text": "We are a physics education research group in the Department of Physics at Penn State University. We believe higher education courses should help students become better learners, better problem-solvers and better critical thinkers. At the same time, students should experience an education system that is fun, rewarding, inclusive, and equitable.\nMeet the team Read our work"
-  },
-  {
-    "objectID": "index.html#research-areas",
-    "href": "index.html#research-areas",
-    "title": "Louis Leblond -- Physics Education Research Group",
-    "section": "Research Areas",
-    "text": "Research Areas\n\n\nOnline Physics & Adult Learners\nWho succeeds in asynchronous online physics, and why? Through interviews with students (in collaboration with Arizona State University), a decade of historical course data, and attitude surveys, we study the barriers and enablers that shape success for adult learners balancing coursework with work and caregiving – including how proctoring, academic integrity, and AI play out in online courses.\nSupported by NSF ECR:BCSER Award #2422432.\n\n\nSelf-Regulated Learning\nHow can we help students plan, monitor, and reflect on their own learning? The Success through Self-Regulated Learning (Nudge/StSRL) project studies how digital prompts embedded in large STEM courses support students’ self-regulated learning, in collaboration with Rayne Sperling’s group in Educational Psychology.\nAn NSF Level 2 IUSE project, Award #2337176.\nProject site\n\n\nAI in Education\nGenerative AI is changing both how students study and how we do research. We are piloting AI tutors in introductory physics and developing methods for using large language models in qualitative coding.\n\n\nAssessment & Grading\nWe design and study assessment practices that are more equitable and more meaningful: alternative and standards-based grading, oral exams in online courses, and a study of graduate qualifying exam reform.\nAlternative grading"
-  },
-  {
-    "objectID": "index.html#funding",
-    "href": "index.html#funding",
-    "title": "Louis Leblond -- Physics Education Research Group",
-    "section": "Funding",
-    "text": "Funding\nOur work is supported by the National Science Foundation (ECR:BCSER Award #2422432 and IUSE Award #2337176). Any opinions, findings, and conclusions are those of the authors and do not necessarily reflect the views of the NSF."
-  },
-  {
-    "objectID": "people.html",
-    "href": "people.html",
-    "title": "People",
-    "section": "",
-    "text": "Louis Leblond\n\n\n\n\nTeaching Professor in Physics & Director of Online Education, Penn State University\nThe long-term objective of his education research program is to help students become better self-directed learners while they experience an education system that is fun, rewarding, inclusive and equitable. He’s always looking for collaborators to learn from and work with!\nEmail Louis"
-  },
-  {
-    "objectID": "people.html#principal-investigator",
-    "href": "people.html#principal-investigator",
-    "title": "People",
-    "section": "",
-    "text": "Louis Leblond\n\n\n\n\nTeaching Professor in Physics & Director of Online Education, Penn State University\nThe long-term objective of his education research program is to help students become better self-directed learners while they experience an education system that is fun, rewarding, inclusive and equitable. He’s always looking for collaborators to learn from and work with!\nEmail Louis"
-  },
-  {
-    "objectID": "people.html#current-students",
-    "href": "people.html#current-students",
-    "title": "People",
-    "section": "Current Students",
-    "text": "Current Students\n\n\n\n\nJude Sullivan\n\n\n\nJude Sullivan\nGraduate student in Psychology and Women’s, Gender, and Sexuality Studies (advisor: Jes Matsick)\nCurrent project: Barriers and enablers for non-traditional adult learners in asynchronous physics courses.\n\n\n\n\n\n\nAshlyn Leary\n\n\n\nAshlyn Leary\nUndergraduate student, Lehigh University – Physics, Sociology, and Data Science minor\nCurrent project: Barriers and enablers for non-traditional adult learners in asynchronous physics courses.\n\n\n\n\n\n\nTyler Lowman\n\n\n\nTyler Lowman\nGraduate student in Physics\nCurrent project: Study of the Qualifying Exam Change Process\n\n\n\n\n\n\nEmery Wingert\n\n\n\nEmery Wingert\nUndergraduate student, Penn State University – SURE program (Summer 2026)\nCurrent projects: Attitudes toward physics (CLASS survey) in asynchronous online courses, and a decade-scale historical study of online versus in-person introductory physics.\n\n\n\n\n\n\nJack Armstrong\n\n\n\nJack Armstrong\nREU student (Summer 2026)\nCurrent project: Study of the Qualifying Exam Change Process."
-  },
-  {
-    "objectID": "people.html#former-students",
-    "href": "people.html#former-students",
-    "title": "People",
-    "section": "Former Students",
-    "text": "Former Students\n\n\n\n\nJulian Mintz\n\n\n\nJulian Mintz\nM.Sc. 2026 (co-advisor with Eric Hudson)\n\n\n\n\n\n\nHeer Patel\n\n\n\nHeer Patel\nUndergraduate student, Penn State University\n\n\n\n\n\n\nMeghan Ishler\n\n\n\nMeghan Ishler\nB.Sc. 2025, Physics and Mathematics\nNow: Graduate student in Mathematics Education at New Hampshire University. Project: Impact of learning strategies in online versus in-person courses.\n\n\n\n\n\n\nEmma Koller\n\n\n\nEmma Koller\nB.Sc. 2020, Physics and Astrophysics\nProject: Study of efficacy of hands-on laboratories in online courses.\n\n\n\n\n\n\nMar Alegre\n\n\n\nMar Alegre\nM.S. 2019\nWork on attitude surveys in introductory physics courses. ANOVA analysis combining CLASS, modified FCI and course grade."
   }
 ]
