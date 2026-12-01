@@ -35,11 +35,11 @@
     "text": "For instructors\nPart of our research program is to uncover if and how AI tutors help students learn. The pedagogical core, the part of the prompt that makes the tutor coach instead of answer, is published openly and can be adapted to another course or another platform.\nQUANTA pedagogical core on Zenodo"
   },
   {
-    "objectID": "quanta.html#contact",
-    "href": "quanta.html#contact",
+    "objectID": "quanta.html#team",
+    "href": "quanta.html#team",
     "title": "QUANTA, an AI physics tutor at Penn State",
-    "section": "Contact",
-    "text": "Contact\nQUANTA is developed in the Penn State Department of Physics with collaborators in educational psychology. Questions about the project can be sent to Louis Leblond at lul29@psu.edu.\nSarah Shandera, Eric Hudson, Chad Hanna, Gus Eberlein and Rayne Sperling helped design the tutor, and Jack Armstrong and Emery Wingert tested early versions. The project is supported by the Eberly College of Science Teaching Innovation Grant and the Penn State AI Center Large Course Transformation program."
+    "section": "Team",
+    "text": "Team\nSarah Shandera, Eric Hudson, Chad Hanna, Gus Eberlein and Rayne Sperling helped design the tutor, and Jack Armstrong and Emery Wingert tested early versions. The project is supported by the Eberly College of Science Teaching Innovation Grant and the Penn State AI Center Large Course Transformation program."
   },
   {
     "objectID": "people.html",
