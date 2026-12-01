@@ -33,6 +33,6 @@ format:
     theme:
       light: cosmo
     css: styles.css
-    toc: true
+    toc: false
     grid:
       body-width: 1000px
